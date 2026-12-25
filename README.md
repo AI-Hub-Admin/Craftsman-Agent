@@ -3,10 +3,21 @@
 
 [AI Agent Marketplace GitHub](https://github.com/aiagenta2z/ai-agent-marketplace) | [Craftsman Agent Github](https://github.com/AI-Hub-Admin/Craftsman-Agent) | [Open Source AI Agent Marketplace DeepNLP](https://www.deepnlp.org/store/ai-agent)|[Agent RL Dataset](https://www.deepnlp.org/store/dataset) | [Deploy & Live URL](https://deepnlp.org/doc/agent_mcp_deployment) | [ProductHunt](https://www.producthunt.com/products/craftsman-agent?launch=craftsman-agent)
 
+**News**: Craftsman Agent Store is Live: Turn your AI design of prototype images/2D/3D models to finished products, connect to 1000+ verified Craftsman, quote price, low MOQ just 1, create order and receive products! 
+
+Craftsman store covers 20+ categories of Toys, 3D Printing, Jewelry Manufacturer and more, quote price from multiple sellers at the same time and find best deals. Talk in ChatGPT/Claude/Agent by connecting to Craftsman Agent Store MCP: https://craftsman-store.aiagenta2z.com/mcp, request quotes or creating order needs authentication at https://craftsman-store-dev.aiagenta2z.com/mcp. Website: https://craftsman-agent.aiagenta2z.com/store/craftsman
+
+**Craftsman Agent Store**
+
+<img width="1534" height="1604" alt="image" src="https://github.com/user-attachments/assets/406f20c3-0c32-455b-b035-6596dcae09d8" />
+
+**Craftsman Agent AI Designer**
+
 <img src="https://static.aiagenta2z.com/scripts/img/comment/80e65ff34838c544f9560047f34a3834.jpg" alt="Craftsman" width="48" height="48" /> Craftsman Agent helps turn your ideas into digital assets and agentic manufacture on demand platform help connect to 1000+ craftsman artists and workshops to make final finished products with just one click.
 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Designer,Social Media Posts Designer, Tesla Car Wrap Designer, 3D Printing Designer and more. Craftsman Agent Store help make your customized picture or design to finish products on state-of-art MOD (Manufacturing on Demand) and POD (Print on Demand) Platform
 
 <img src="https://craftsman-agent.aiagenta2z.com/static/website/toy_designer/stuffed_toy/steve_stuff_toy.png" alt="Craftsman-agent 3D Stuffed Toy Generator" width="500" />
+
 
 | Skills                                                | Description                                                                                                                                                                                                                                                                                                                                                                                                      |
 |-------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -64,6 +75,7 @@ and Marketplace allows users to set price per Digital resources to upload and sh
 | Craftsman Agent Workspace                              | https://craftsman-agent.aiagenta2z.com/workspace   |
 | Craftsman Agent Marketplace                            | https://craftsman-agent.aiagenta2z.com/marketplace |
 | Craftsman Agent Store Manufacturing on Demand Platform | https://craftsman-agent.aiagenta2z.com/store |
+| Craftsman Agent Store Craftsman Seller List | https://craftsman-agent.aiagenta2z.com/store/craftsman |
 
 
 ### Example 
