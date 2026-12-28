@@ -7,14 +7,23 @@
 
 Craftsman store covers 20+ categories of Toys, 3D Printing, Jewelry Manufacturer and more, quote price from multiple sellers at the same time and find best deals. Talk in ChatGPT/Claude/Agent by connecting to Craftsman Agent Store MCP: https://craftsman-store.aiagenta2z.com/mcp, request quotes or creating order needs authentication at https://craftsman-store-dev.aiagenta2z.com/mcp. Website: https://craftsman-agent.aiagenta2z.com/store/craftsman
 
-**Craftsman Agent Store**
+### **Craftsman Agent Store**
 
-<img width="1534" height="1604" alt="image" src="https://github.com/user-attachments/assets/406f20c3-0c32-455b-b035-6596dcae09d8" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/406f20c3-0c32-455b-b035-6596dcae09d8" />
 
-**Craftsman Agent AI Designer**
+An agentic commerce marketplace connecting customers, designers, and manufacturers to turn ideas into custom products through AI-powered design, automatic quotations, and manufacturing workflows.
 
-<img src="https://static.aiagenta2z.com/scripts/img/comment/80e65ff34838c544f9560047f34a3834.jpg" alt="Craftsman" width="48" height="48" /> Craftsman Agent helps turn your ideas into digital assets and agentic manufacture on demand platform help connect to 1000+ craftsman artists and workshops to make final finished products with just one click.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — Guidelines for store owners and developers to submit stores, products, and contributions.
+- [AGENT.md](AGENT.md) — Store directory featuring categories, creative services, and manufacturing capabilities.
+- [Craftsman Agent Store](https://craftsman-agent.aiagenta2z.com/) — Explore stores, discover products, and connect with makers.
+
+### **Craftsman Agent Designer**
+
+<img src="https://static.aiagenta2z.com/scripts/img/comment/80e65ff34838c544f9560047f34a3834.jpg" alt="Craftsman" width="48" height="48" /> 
+
+Craftsman Agent helps turn your ideas into digital assets and agentic manufacture on demand platform help connect to 1000+ craftsman artists and workshops to make final finished products with just one click.
 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Designer,Social Media Posts Designer, Tesla Car Wrap Designer, 3D Printing Designer and more. Craftsman Agent Store help make your customized picture or design to finish products on state-of-art MOD (Manufacturing on Demand) and POD (Print on Demand) Platform
+
 
 <img src="https://craftsman-agent.aiagenta2z.com/static/website/toy_designer/stuffed_toy/steve_stuff_toy.png" alt="Craftsman-agent 3D Stuffed Toy Generator" width="500" />
 
